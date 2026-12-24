@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Liftverse — Offline Strength Log",
+  "short_name": "Liftverse",
+  "description": "Your private, offline-first strength log and cosmic rank tracker.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b0b09",
+  "theme_color": "#0b0b09",
+  "categories": ["health", "fitness", "lifestyle"],
+  "icons": [
+    { "src": "icons/liftverse-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/liftverse-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
